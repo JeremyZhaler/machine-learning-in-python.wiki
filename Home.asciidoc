@@ -1,0 +1,12 @@
+
+从今天开始阅读Machine learning in Python（中英对照）
+预计在20天之内读完
+读完时间12-04-2017
+
+第一章
+
+两类核心算法
+1.惩罚回归方法（Pennalized Regression Method)
+2.集成方法（Ensemble Methods）
+
+#实验的时候因为少写了一个括号，导致怀疑整个代码写错，浪费了20分钟对比代码问题！以后要仔细再仔细
